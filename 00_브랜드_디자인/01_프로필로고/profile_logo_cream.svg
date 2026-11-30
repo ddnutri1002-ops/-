@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><rect width="1000" height="1000" fill="#F7F2E8"/>
+    <g transform="translate(500,500) scale(0.93) translate(-500,-500)">
+  <circle class="ring" cx="500" cy="500" r="372" fill="none" stroke="#93AE8F" stroke-width="44"/>
+  <g class="spoon" transform="translate(500,500) rotate(45) translate(0,56) scale(1.1)">
+    <path d="M0,-356 C20,-326 150,-262 146,-146 C142,-62 82,-16 0,-16 C-82,-16 -142,-62 -146,-146 C-150,-262 -20,-326 0,-356 Z M-8,-268 A8,8 0 0 1 8,-268 L8,-50 A8,8 0 0 1 -8,-50 Z" fill="#2E4A3B" fill-rule="evenodd"/>
+    <path d="M-13,-30 L13,-30 L27,222 A27,27 0 0 1 -27,222 Z" fill="#2E4A3B"/>
+  </g>
+  <circle class="seed" cx="318" cy="318" r="40" fill="#E2B65A"/></g></svg>
