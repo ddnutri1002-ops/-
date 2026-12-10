@@ -133,52 +133,52 @@
 
 ---
 
-## 5. 장면별 실사 이미지 생성 프롬프트
+## 5. 장면별 실사 이미지 생성 프롬프트 (한국어)
 
 **모든 프롬프트 공통 끝부분** (각 프롬프트 뒤에 붙여 사용):
-`Photorealistic, ultra realistic food photography, professional documentary photography, natural Korean home environment, natural soft window light, realistic skin texture, Vertical 9:16, no text, no logo, no watermark`
-(Midjourney라면 끝에 `--ar 9:16 --style raw` 추가)
+`실사 사진, 초고해상도 사실적인 음식 사진, 전문 다큐멘터리 사진 스타일, 자연스러운 한국 가정 환경, 창으로 들어오는 부드러운 자연광, 사실적인 피부 질감, 세로 9:16 비율, 글자·로고·워터마크 없음`
 
-**S01** Overhead view of a wooden Korean home dining table with four foods arranged together: a grilled mackerel on a white plate, a small glass bowl of golden extra virgin olive oil, a ceramic dish of mixed nuts, and side dishes of seasoned spinach and blanched broccoli, steamed rice and doenjang soup, warm morning light,
+**S01** 한국 가정의 원목 식탁을 위에서 내려다본 장면. 흰 접시의 고등어구이, 황금빛 엑스트라버진 올리브유가 담긴 작은 유리그릇, 여러 견과류가 담긴 도자기 그릇, 시금치나물과 데친 브로콜리 반찬, 흰쌀밥과 된장국이 함께 차려져 있음. 따뜻한 아침 햇살,
 
-**S02** Korean married couple in their 60s sitting face to face at a breakfast table in a modest apartment kitchen, natural relaxed expressions, simple homemade Korean side dishes, soft warm morning light through a window, candid documentary moment,
+**S02** 소박한 아파트 주방 식탁에 마주 앉아 아침을 먹는 60대 한국인 부부. 편안하고 자연스러운 표정, 소박한 집밥 반찬, 창으로 들어오는 따뜻한 아침 햇살, 꾸밈없는 다큐멘터리 순간,
 
-**S03** Close-up of a white ceramic bowl filled with mixed unsalted nuts (walnuts, almonds, cashews), rich natural brown textures, shallow depth of field, warm tones,
+**S03** 흰 도자기 그릇에 가득 담긴 무염 견과류(호두, 아몬드, 캐슈넛) 클로즈업. 풍부한 갈색 질감, 얕은 피사계 심도, 따뜻한 색감,
 
-**S04** Macro shot of a cracked walnut and a halved almond showing their inner texture, dark wooden background, dramatic side light,
+**S04** 껍질을 깬 호두와 반으로 자른 아몬드의 속 단면 접사. 어두운 원목 배경, 측면에서 들어오는 극적인 빛,
 
-**S05** Close-up of a Korean woman's hands in her 50s tearing open a small single-serving pouch of plain mixed nuts and pouring it into a small dish, kitchen table, plain unbranded packaging,
+**S05** 50대 한국 여성의 손이 하루 견과 소포장 봉지를 뜯어 작은 그릇에 붓는 클로즈업. 식탁 위, 상표 없는 무지 포장지,
 
-**S06** Korean grandmother in her 70s holding a small portion of mixed nuts in her open palm, gentle smile, realistic wrinkles and age spots, sitting at home in a cardigan, soft daylight,
+**S06** 70대 한국 할머니가 펼친 손바닥 위에 견과류 한 봉지 분량을 올려 보여주는 장면. 온화한 미소, 사실적인 주름과 검버섯, 카디건 차림, 집 안, 부드러운 낮 햇살,
 
-**S07** Slow pour of golden green extra virgin olive oil from a dark glass bottle, glowing liquid caught in backlight, Korean kitchen background softly blurred,
+**S07** 짙은 색 유리병에서 천천히 흘러내리는 황금빛 엑스트라버진 올리브유. 역광에 빛나는 기름 줄기, 배경은 흐릿한 한국 가정 주방,
 
-**S08** Fresh green olives next to a small glass dish of extra virgin olive oil on a linen cloth, macro detail of oil surface, clean natural light,
+**S08** 리넨 천 위에 놓인 싱싱한 초록 올리브 열매와 엑스트라버진 올리브유가 담긴 작은 유리그릇. 기름 표면의 접사 디테일, 깨끗한 자연광,
 
-**S09** Close-up of a Korean woman's hand drizzling a thin circle of extra virgin olive oil from a spoon over washed white rice and water inside an electric rice cooker inner pot, Korean home kitchen counter, natural light,
+**S09** 전기밥솥 내솥에 씻은 쌀과 물이 담겨 있고, 한국 여성의 손이 숟가락으로 엑스트라버진 올리브유를 얇게 한 바퀴 둘러 붓는 클로즈업. 한국 가정 주방 조리대, 자연광,
 
-**S10** Freshly cooked glossy white rice being scooped with a rice paddle from a rice cooker, rising steam, each grain shiny and distinct, warm Korean kitchen,
+**S10** 밥솥에서 주걱으로 막 지은 윤기 나는 흰쌀밥을 푸는 장면. 피어오르는 김, 밥알 하나하나가 반짝이고 살아 있음, 따뜻한 한국 주방,
 
-**S11** Traditional Korean outdoor market vegetable stall with fresh spinach, broccoli, carrots, perilla leaves and tomatoes in plastic baskets, elderly vendor in background, vivid natural colors, morning market atmosphere,
+**S11** 한국 전통시장 채소 좌판. 플라스틱 바구니에 담긴 싱싱한 시금치, 브로콜리, 당근, 깻잎, 토마토. 뒤쪽에 나이 지긋한 상인, 선명한 자연색, 아침 시장 분위기,
 
-**S12** Macro close-up of freshly blanched vivid green broccoli florets and spinach leaves with water droplets, crisp texture, bright natural light,
+**S12** 막 데친 선명한 초록색 브로콜리 송이와 시금치 잎의 접사. 맺힌 물방울, 아삭한 질감, 밝은 자연광,
 
-**S13** Korean woman in her 60s lifting blanched broccoli out of a pot with a strainer, steam rising, ordinary Korean home kitchen, candid motion,
+**S13** 60대 한국 여성이 냄비에서 데친 브로콜리를 체망으로 건져 올리는 장면. 피어오르는 김, 평범한 한국 가정 주방, 자연스러운 동작,
 
-**S14** Korean home meal table set for one: steamed multigrain rice, soup, and three colorful vegetable side dishes (seasoned spinach, stir-fried carrot, broccoli with sesame), top-down view, warm light,
+**S14** 1인 한식 밥상을 위에서 내려다본 장면. 잡곡밥, 국, 색색의 채소 반찬 세 가지(시금치나물, 당근볶음, 참깨 뿌린 브로콜리무침), 따뜻한 조명,
 
-**S15** Fresh whole mackerels with blue-silver striped skin and whole Spanish mackerels (samchi) with silver spotted skin on crushed ice at a Korean traditional fish market, glistening scales, dramatic natural light,
+**S15** 한국 전통시장 생선가게 얼음 위에 놓인 싱싱한 통고등어(푸른 은빛 줄무늬 껍질)와 통삼치(은색 바탕에 점무늬, 길쭉한 몸). 반짝이는 비늘, 극적인 자연광,
 
-**S16** Macro shot of raw mackerel fillet and Spanish mackerel fillet side by side showing flesh grain and fat lines, on a wooden cutting board, clean daylight,
+**S16** 원목 도마 위에 나란히 놓인 생고등어 살과 생삼치 살의 접사. 살결과 지방층의 결이 보임, 깨끗한 낮 햇살,
 
-**S17** Mackerel fillet sizzling in a cast iron pan, golden crispy skin, light steam and oil droplets, Korean home stove, appetizing close-up,
+**S17** 무쇠 팬에서 지글지글 구워지는 고등어. 노릇하고 바삭한 껍질, 살짝 피어오르는 김과 튀는 기름방울, 한국 가정 가스레인지, 먹음직스러운 클로즈업,
 
-**S18** Three-generation Korean family (grandparents, middle-aged parents, a teenager) sharing grilled Spanish mackerel and braised mackerel with radish at a home dinner table, natural laughter, warm evening light, candid documentary style,
+**S18** 조부모, 중년 부모, 10대 자녀가 함께하는 한국 3대 가족이 집 저녁 식탁에서 삼치구이와 무를 넣은 고등어조림을 나눠 먹는 장면. 자연스러운 웃음, 따뜻한 저녁 조명, 꾸밈없는 다큐멘터리 스타일,
 
-**S19** Top-down view of a warm balanced Korean home meal: grilled mackerel, spinach namul, blanched broccoli, a small dish of mixed nuts, a glass cruet of olive oil, glossy white rice and soup, family table setting,
+**S19** 균형 잡힌 따뜻한 한식 밥상을 위에서 내려다본 장면. 고등어구이, 시금치나물, 데친 브로콜리, 견과류가 담긴 작은 그릇, 올리브유가 담긴 유리 오일병, 윤기 나는 흰쌀밥과 국, 가족 식탁 차림,
 
-**S20** Elderly Korean couple in their 70s smiling and eating dinner together at home, natural affectionate interaction, realistic aging skin, warm lamp light, documentary photography,
+**S20** 70대 한국인 노부부가 집에서 웃으며 함께 저녁을 먹는 장면. 다정하고 자연스러운 모습, 사실적인 나이 든 피부, 따뜻한 스탠드 조명, 다큐멘터리 사진,
 
+> **사용 팁:** 한국어 프롬프트를 잘 알아듣는 도구(Vrew AI 이미지, 뤼튼, 캔바, 달리·ChatGPT 등)에서는 그대로 쓰세요. Midjourney처럼 영어에서 결과가 더 좋은 도구라면 이 문장을 번역해서 쓰고, 끝에 `--ar 9:16 --style raw`를 붙이세요.
 > **이미지 품질 체크:** 손가락 개수, 젓가락 쥔 모양, 한국 반찬 모양(서양식 샐러드로 바뀌지 않았는지), 그릇·포장지에 이상한 글자나 상표가 생기지 않았는지 꼭 확인하세요. 삼치는 AI가 고등어와 비슷하게 그리는 경우가 많으니 '은색 바탕에 점무늬, 길쭉한 몸'인지 확인하세요.
 > **유튜브 정책:** 실제처럼 보이는 AI 생성 인물이 나오므로 업로드할 때 **'변경되거나 합성된 콘텐츠' 항목을 '예'로** 체크하세요. AI 인물을 '실제 환자'나 '실제 사례'처럼 소개하지 않습니다.
 
